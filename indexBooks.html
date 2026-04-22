@@ -1,194 +1,361 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library</title>
-    <link rel="stylesheet" href="stylesLibrary.CSS">
-    <script src="https://kit.fontawesome.com/20342d43b9.js" crossorigin="anonymous"></script>
-   <script src="index.js"></script> 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library</title>
+  <link rel="stylesheet" href="stylesLibrary.CSS">
+  <script src="https://kit.fontawesome.com/20342d43b9.js" crossorigin="anonymous"></script>
+  <script src="index.js"></script>
 </head>
+
 <body>
-    <Section id="landing">
-
-        <nav>
-            <div class="nav__container">
-                <img class="logo" src="/Flex/Portfolio/Assets/Assests 2/assets/Library.svg" alt="">
-                <ul class="nav_links">
-                    <li> <a href="#" class="nav_link">Home</a></li>
-                    <li> <a href="#" class="nav_link">Contacts</a></li>
-                    <li> <a href="#" class="nav_link nav_link--primary">Books</a></li>
-                </ul>
-            </div>
-          <button class="btn__menu" onclick="openMenu()">
-            <i class="fas fa-bars"></i>
-            </button>
-        <div class="menu__backdrop">
-         <button class="btn__menu  btn__menu--close" onclick="closeMenu()">
-            <i class="fas fa-times"></i>
+  <section id="landing">
+    <nav>
+      <div class="nav__container">
+        <img class="logo" src="Library Assests/Library.svg" alt="Library Logo">
+        <ul class="nav__links">
+          <li><a href="#" class="nav__link">Home</a></li>
+          <li><a href="#" class="nav__link">Contacts</a></li>
+          <li><a href="#features" class="nav__link nav__link--primary">Books</a></li>
+        </ul>
+        <button class="btn__menu btn__menu--open" onclick="openMenu()">
+          <i class="fas fa-bars"></i>
         </button>
-    
-         <ul class="menu__links">
+        <div class="menu__backdrop">
+          <button class="btn__menu btn__menu--close " onclick="closeMenu()">
+            <i class="fas fa-times"></i>
+          </button>
+          <ul class="menu__links">
             <li class="menu__list">
-                <a href="#" class="menu__link">Home</a>
+              <a href="#" class="menu__link">Home</a>
             </li>
             <li class="menu__list">
-                <a href="#features" class="menu__link">Books</a>
+              <a href="#features" class="menu__link">Books</a>
             </li>
             <li class="menu__list">
-                <a href="#" class="menu__link no-cursor">Contacts</a>
+              <a class="menu__link no-cursor">Contacts</a>
             </li>
-         </ul>
-         </div>
-        </nav>
-        <header>
-            <div class="header__container">
-                <div class="header_description">   
-                <h1 class="header__title">Welcome to  Pennsylvainia's
-                      most awarded online Library.</h1>
-                <h2 class="header__subtitle">Discover a world of<b ><span class="red"> Knowledge and adventure</span></b> with Pennsylvainia's most awarded online library platform</h2>
-                <button class="header__button"><span class="button">Explore Now</span></button>
-                <img src="/Library Assests/Undraw_Books.svg" alt="">   
+          </ul>
+        </div>
+      </div>
+      </nav>
+      <header>
+        <div class="header__container">
+          <div class="header__description">
+            <h1>Welcome to Pennsylvania's most awarded online Library.</h1>
+            <h2>Discover a world of <span class="red">Knowledge and adventure</span> with Pennsylvania's most awarded online library platform</h2>
+            <a href="#features">
+              <button class="btn">Explore Now</button>
+            </a>
           </div>
-                <figure class="header__img--wrapper">
-                    <img src="/Flex/Portfolio/Assets/Assests 2/assets/Undraw_Books.svg" alt="">
-                </figure>
-            </div>
-  </header>
-        </Section>
+          <figure class="header__img--wrapper">
+            <img src="Library Assests/Undraw_Books.svg" alt="">
+          </figure>
+        </div>
+      </header>
+    </section>
     <main>
-       
-        <section id="highlights">
-            <div class="highlights">
-                <img src="Library Assests/wave.svg" alt="">
-            </div>
-        </section>
-        <div class="highlight__container">
-            <div class="row">
-                <h2 class="section__title">Why choose <span class="red">Library</span></h2>
-                <div class="highlight__wrapper">
-                    
-                    <div class="highlight">
-                        <div class="highlight__img">
-                            <i class="fa-solid fa-bolt-lightning"></i>
-                        </div>
-                        <h3 class="highlight__subtitle">Easy and quick</h3>
-                        <p class="highlight__para">Get access to the book you purchase.</p>
-                    </div>
-                    
-                    <div class="highlight">
-                        <div class="highlight__img">
-                            <i class="fa-solid fa-book-open"></i>
-                        </div>
-                        <h3 class="highlight__subtitle">10,000+ books</h3>
-                        <p class="highlight__para">Library has books in all your favorite Categories.</p>
-                    </div>
-                    <div class="highlight">  
-                        <div class="highlight__img">
-                            <i class="fa-solid fa-tag"></i>
-                        </div>
-                        <h3 class="highlight__subtitle">Affordable</h3>
-                        <p class="highlight__para">Get your hands on popular books for as little as $10.</p>
-                        
-                    </div>
-                </div> 
-                        </div>
-                    </div>
-           
-        <section id="features">
-        <div class="book_container">
-            <div class="book_row">
-                <h2 class="section_title">Featured<span class="red"> Books</span></h2>
-            <div class="books">
-                <div class="book">
-                    <figure>
-                        <img class="book_img" src="Library Assests/atomic habits.jpg">
-                        <div class="book_title">
-                            Crack the Coding Interview
-                            <div class="book_ratings">
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star-half-alt"></i>  
-                            </div>
-                            <span class="book__price--normal">
-                                $59.99</span> $14.95
-                        </div>
-                    </figure>
-                    <div class="book_price">
-                            
-                <div class="book">
-                    <figure>
-                        <img class="book_img" src="Library Assests/book-1.jpeg">
-                        <div class="book_title">
-                            Atomic Habits
-                            <div class="book_ratings">
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star"></i>  
-                                <i class="fas fa-star-half-alt"></i>  
-                            </div>
-                            <div class="book_price">
-                                <span class="book__price--normal">
-                                    $39.95</span> $12.95
-                                </div>
-                        
-                            </figure>
-                            
-                <div class="book">
-                    <figure>
-                        <img class="book_img" src="Library Assests/david goggins.jpeg">
-                        <div class="book_title">
-                         Can't Hurt Me
-                         <div class="book_ratings">
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star-half-alt"></i>  
-                            </div>
-                            <div class="book_price">
-                                <span class="book__price--normal"></span>
-                                $28.95
-                            </div>
-                    </figure>
-                            
-                <div class="book">
-                    <figure>
-                        <img class="book_img" src="Library Assests/deep work.jpeg">
-                        <div class="book_title">
-                         Deep Work
-                         <div class="book_ratings">
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star"></i>  
-                             <i class="fas fa-star-half-alt"></i>  
-                            </div>
-                            <div class="book_price">
-                                <span class="book__price--normal">
-                                    $39.95</span> $22.95
-                                </div>
-                                </figure>
-                            
-            </div>
-        </div>
-        </div>
-        
-
-    </section>
-        <div id="recent">
+      <section id="highlights">
         <div class="container">
-            <div class="row">
-
+          <div class="row">
+            <h2 class="section__title">Why choose <span class="red">Library</span></h2>
+            <div class="highlight__wrapper">
+              <div class="highlight">
+                <div class="highlight__img">
+                  <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="highlight__subtitle">Easy and Quick</h3>
+                <p class="highlight__para">Get access to the book you purchased online instantly.</p>
+              </div>
+              <div class="highlight">
+                <div class="highlight__img">
+                  <i class="fas fa-book-open"></i>
+                </div>
+                <h3 class="highlight__subtitle">10,000+ Books</h3>
+                <p class="highlight__para">Library has books in all your favorite categories.</p>
+              </div>
+              <div class="highlight">
+                <div class="highlight__img">
+                  <i class="fas fa-tags"></i>
+                </div>
+                <h3 class="highlight__subtitle">Affordable</h3>
+                <p class="highlight__para">Get your hands on popular books for as little as $10.</p>
+              </div>
             </div>
+          </div>
         </div>
-
+      </section>
+  
+      <section id="features">
+        <div class="container">
+          <div class="row">
+            <h2 class="section__title">Featured <span class="red">Books</span></h2>
+            <div class="books">
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/atomic habits.jpg" alt="">
+                </figure>
+                <div class="book__title">Crack the Coding Interview</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$59.99</span> $14.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-1.jpeg" alt="">
+                </figure>
+                <div class="book__title">Atomic Habits</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$39.95</span> $12.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/david goggins.jpeg" alt="">
+                </figure>
+                <div class="book__title">Can't Hurt Me</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$45.99</span> $28.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/deep work.jpeg" alt="">
+                </figure>
+                <div class="book__title">Deep Work</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$39.95</span> $22.95
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+   <section id="latest__books">
+        <div class="container">
+          <div class="row">
+            <h2 class="section__title">Latest  <span class="red">Books</span></h2>
+            <div class="books">
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-1.jpeg" alt="">
+                </figure>
+                <div class="book__title">The 10 X Rule</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$59.99</span> $14.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-2.jpeg" alt="">
+                </figure>
+                <div class="book__title">Be Obsessed Or Be Average</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$39.95</span> $12.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-3.jpeg" alt="">
+                </figure>
+                <div class="book__title">Rich Dad Poor Dad</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$45.99</span> $28.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-4.jpeg" alt="">
+                </figure>
+                <div class="book__title">Cashflow Quadrant</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$39.95</span> $22.95
+                </div>
+              </div>
+            </div>
+            <div class="books">
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-5.jpeg" alt="">
+                </figure>
+                <div class="book__title">The 48 Laws of Power</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$59.99</span> $14.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-6.jpeg" alt="">
+                </figure>
+                <div class="book__title">The 5 Second Rule</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$39.95</span> $12.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-7.jpg" alt="">
+                </figure>
+                <div class="book__title">Your next five moves</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$45.99</span> $28.95
+                </div>
+              </div>
+              <div class="book">
+                <figure class="book__img--wrapper">
+                  <img class="book__img" src="Library Assests/book-8.jpeg" alt="">
+                </figure>
+                <div class="book__title">The 48 Laws of Mastery</div>
+                <div class="book__ratings">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="book__price">
+                  <span class="book__price--normal">$39.95</span> $22.95
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    <section id="explore">
+      <div class="container">
+        <div class="row__column">
+  <h2 class="section__title" >Explore more<span class="red"> Books</span></h2> 
+  <a href="#features">
+  <button class="btn">Explore Now</button>
+  </a>    
+        </div> 
+      </div>
     </section>
-</main>
-</body>
-</html>
+    </main>
+    
+  <footer>
+    <div class="footer__container">
+      <div class="row">
+        <a href="#" class="footer__link">
+          
+          <figure class="footer__logo">   
+            <img src="./Library Assests/Library.svg" alt="footer__logo--img">
+          </figure>
+        </a>
+        <div class="footer__list">
+          <div class="footer__links">
+            
+  
+              <a href="#" class="footer__link"><span class="red">Home</span></a>
+              <a href="#" class="footer__link no-cursor"><span class="red">Contacts</span></a>
+              <a href="#" class="footer__link"><span class="red">Books</span></a>
+              <a href="#" class="footer__link no-cursor"><span class="red">About</span></a>
+              
+            
+          </div>
+          <h1 class="footer__copyright">Copyright &copy; 2024 Library. All rights reserved.</h1>
+        </div>
+      </div>  
+    </div>
+  </footer> 
+    </body>
+    </html>
+     
+            
+        
+      
+      
+      
+      
+      
+      
+      
+      
+     
+      
+
+
+          
+          
+  
+          
+
